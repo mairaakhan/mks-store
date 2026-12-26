@@ -1,0 +1,4 @@
+form{display:grid;gap:10px;max-width:520px}input,textarea,select,button{font:inherit;color:inherit;padding:8px 14px;background:var(--card);border:1px solid transparent;border-radius:12px}
+button{background:none;border-color:var(--gold);border-radius:40px;cursor:pointer;transition:.3s}button:hover,button.on{background:var(--ink);color:var(--bg)}
+.split svg{width:100%}:focus-visible{outline:2px solid var(--gold)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}

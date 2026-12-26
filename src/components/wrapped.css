@@ -1,0 +1,10 @@
+.care{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:64px;align-items:center;padding:110px 7vw 130px;background:#f4f4f4;color:#000}
+.care .eyebrow{font-size:12px;letter-spacing:.35em;text-transform:uppercase;color:#777}
+.care h2{font-size:clamp(3rem,6.5vw,5.5rem)!important;line-height:1;margin:14px 0 20px}.care-copy p{max-width:36ch;color:#444}.care-copy .pill{margin-top:26px;background:#000;color:#fff!important}
+.care-art{position:relative;width:min(420px,84%);justify-self:center}
+.arch{--px:0px;--py:0px;position:relative;aspect-ratio:4/5;border-radius:999px 999px 24px 24px;overflow:hidden;background:#fff;box-shadow:0 30px 60px #0002}
+.care-art:before{content:'';position:absolute;inset:0;translate:20px 20px;border:1px solid #000;border-radius:999px 999px 24px 24px;transition:translate .5s}.care-art:hover:before{translate:30px 30px}
+.arch img{max-width:none;position:absolute;inset:-6%;width:112%;height:112%;translate:var(--px) var(--py);filter:grayscale(1);transition:filter .6s,translate .3s ease-out}.care-art:hover .arch img{filter:none}
+.seal{position:absolute;left:-46px;bottom:36px;width:120px;height:120px;fill:#fff;font:500 10.5px Jost,sans-serif;letter-spacing:.12em;animation:seal 20s linear infinite;z-index:2}
+.seal .mks{font:600 17px 'Bodoni Moda',serif;letter-spacing:0;animation:none}@keyframes seal{to{rotate:360deg}}
+@media(prefers-reduced-motion:reduce){.seal{animation:none}}

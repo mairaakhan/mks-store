@@ -1,0 +1,19 @@
+.shade{position:fixed;inset:0;background:#0006;backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:.35s;z-index:40}.shade.open{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);background:#fff;z-index:41;display:flex;flex-direction:column;translate:105% 0;visibility:hidden;transition:translate .45s cubic-bezier(.22,1,.36,1),visibility .45s}
+.drawer.open{translate:0 0;visibility:visible}.drawer header,.drawer footer{padding:18px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #eee}
+.drawer footer{display:grid;gap:8px;border:0;border-top:1px solid #eee;background:#fff;color:#000}.drawer-body{flex:1;overflow:auto;padding:0 18px}
+.line{display:grid;grid-template-columns:64px 1fr auto;gap:12px;padding:14px 0;border-bottom:1px solid #f0f0f0;align-items:start}.line small{color:#777}
+.thumb{width:64px;height:76px;border-radius:12px;background:#f7f4f1;display:grid;place-items:center;overflow:hidden}.thumb img{width:100%;height:100%;object-fit:contain}
+.qty{display:flex;gap:8px;align-items:center;margin-top:6px}.qty button{padding:0 10px}.qty .remove{border:0;text-decoration:underline;font-size:13px}
+.sum{display:flex;justify-content:space-between}.solid{background:#000;color:#fff!important;border:1px solid #000;border-radius:40px;padding:12px;text-align:center}
+.checkout{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;max-width:1100px;margin:auto;align-items:start}
+.checkout form{display:grid;gap:12px;max-width:none}.checkout fieldset{border:1px solid #e8e8e8;border-radius:20px;padding:18px;display:grid;grid-template-columns:1fr 1fr;gap:12px;min-width:0}
+.checkout legend{padding:0 8px;font-weight:500}.checkout label{display:grid;gap:3px;font-size:13px}.checkout .wide{grid-column:1/-1}.checkout input,.checkout select,.checkout textarea{width:100%;min-width:0}
+.receipt{background:#faf8f6;border-radius:24px;padding:20px;position:sticky;top:calc(var(--nav,60px) + 12px)}.receipt .coupon{display:flex;gap:8px;margin:14px 0}.receipt .coupon input{flex:1;min-width:0;background:#fff}
+@media(max-width:800px){.checkout{grid-template-columns:minmax(0,1fr)}.receipt{position:static}.checkout fieldset{grid-template-columns:1fr}}
+.wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:40px;align-items:center;padding:80px 6vw;background:#f7f1ea}
+.wrap-img{width:100%;max-height:460px;object-fit:cover;border-radius:28px}
+.gift{position:relative;width:min(280px,70vw);aspect-ratio:1;margin:30px auto 0;background:#111;border-radius:14px;box-shadow:0 30px 50px #0003}
+.gift:before,.gift:after{content:'';position:absolute;background:#c9a24b}.gift:before{left:46%;width:8%;top:0;bottom:0}.gift:after{top:30%;height:8%;left:0;right:0}
+.gift span{position:absolute;left:50%;top:34%;translate:-50% -100%;font-size:80px;line-height:1;transition:rotate .5s,scale .5s}.gift:hover span{rotate:-10deg;scale:1.15}
+.gift b{position:absolute;bottom:12%;left:8%;color:#fff;font:600 24px 'Bodoni Moda',serif}

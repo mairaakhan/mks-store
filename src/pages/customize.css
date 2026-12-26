@@ -1,0 +1,15 @@
+.lab-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:32px;margin-top:28px;align-items:start}
+.step{margin-bottom:28px;animation:stepin .5s ease both}@keyframes stepin{from{opacity:0;transform:translateY(16px)}}
+.step h3{display:flex;gap:10px;align-items:center}.step h3 b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#000;color:#fff;font:500 14px Jost,sans-serif}
+.lab .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(105px,1fr));gap:10px;margin:0}
+.lab .tiles .tile{aspect-ratio:auto;max-height:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:14px 6px;border:1px solid #ddd;border-radius:22px;background:#fff;color:#000;font:300 14px Jost,sans-serif}
+.lab .tiles .tile.on{border-color:#000;box-shadow:inset 0 0 0 1px #000;background:#f0f0f0}.tile span{font-size:30px;line-height:1.2}.tile img{width:48px;height:48px;object-fit:contain}
+.lab button.on{background:#000;color:#fff}.lab button:disabled{opacity:.45;pointer-events:none}
+.summary{position:sticky;top:calc(var(--nav,60px) + 12px);border:1px solid #eee;border-radius:32px;padding:18px;background:linear-gradient(#fff,#f5f5f5)}
+.board{width:100%;max-height:48vh;user-select:none;touch-action:none}
+.charm{cursor:grab;outline:none}.charm:active{cursor:grabbing}.charm.picked .halo,.charm:focus-visible .halo{stroke:#000;stroke-dasharray:3 4}
+.dangle{animation:dangle 1.6s ease-out}@keyframes dangle{0%{transform:rotate(24deg) scale(.4)}35%{transform:rotate(-14deg) scale(1.15)}65%{transform:rotate(6deg)}to{transform:none}}
+.summary dl{margin:14px 0}.summary dl div{display:flex;justify-content:space-between;border-bottom:1px dashed #ddd;padding:4px 0}.summary .total{font-size:1.4rem;border:0}.total dd{animation:pop .4s}
+@media(max-width:800px){.summary{position:static;order:-1}}
+.board{max-height:34vh}@media(min-width:801px){.summary{max-height:calc(100svh - var(--nav,60px) - 24px);overflow:auto}}
+.lab-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}.board{max-height:66vh;min-height:380px}.type-icon{width:46px;height:46px}.lab .tile span{font-size:40px}.lab .tiles img{width:64px;height:64px}@media(max-width:800px){.lab-grid{grid-template-columns:minmax(0,1fr)}.board{min-height:0}}

@@ -1,0 +1,10 @@
+.foot2{--mx:50%;--my:50%;position:relative;z-index:6;overflow:hidden;background:radial-gradient(520px circle at var(--mx) var(--my),#fff,transparent 70%),#e6e6e6;color:#000;border-radius:3rem 3rem 0 0;margin-top:-2.5rem;box-shadow:0 -20px 50px #0001;padding:72px 7vw 22px}
+.foot2 .cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px}.foot2 h3{font-size:1.5rem;margin-bottom:8px}.foot2 p{color:#555;font-size:14px;max-width:30ch}
+.foot2 .col,.foot2 .cols>div{display:grid;gap:10px;align-content:start}.foot2 b{font-size:12px;letter-spacing:.25em;text-transform:uppercase;color:#666;font-weight:400}
+.foot2 .col a{width:fit-content;font-size:15px;background:linear-gradient(#000,#000) left bottom/0 1px no-repeat;transition:background-size .3s,translate .3s}.foot2 .col a:hover{background-size:100% 1px;translate:4px 0}.foot2 .col span{color:#555;font-size:15px}
+.foot2 .social{display:flex;gap:10px}.foot2 .social a,.foot2 .social button{display:grid;place-items:center;width:42px;height:42px;padding:0;border:1px solid #000;border-radius:50%;background:none;color:#000}.foot2 .social a:hover,.foot2 .social button:hover{background:#000;color:#fff}
+.foot2 .note{min-height:20px;font-size:13px}
+.foot2 .giant{display:block;margin:44px 0 0;font:400 clamp(6rem,30vw,26rem)/.78 'Bodoni Moda',serif;text-align:center;letter-spacing:-.04em;user-select:none;color:transparent;
+  background:radial-gradient(420px circle at var(--mx) 80%,#000,#c9c9c9 62%) text;-webkit-background-clip:text;background-clip:text;padding-bottom:.06em}
+.foot2 .legal{max-width:none;text-align:center;font-size:12px;margin-top:16px;color:#666}
+@media(max-width:760px){.foot2 .cols{grid-template-columns:1fr 1fr}}
